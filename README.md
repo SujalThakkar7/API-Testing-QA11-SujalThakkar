@@ -47,10 +47,9 @@ A total of 25 test cases are prepared covering positive, negative and edge testi
 
 ## 8. Project Structure
 
-- **docs/** – Test plan, test scenarios, test cases and test results.
-- **postman/** – Postman collection and environment template.
-- **test-data/** – JSON test data and payloads.
-- **reports/** – Test execution results and screenshots.
+- **DR704_API_Docs** – Test plan, test scenarios, test cases and test results.
+- **DR704_API_Project/All APIs** – Postman collection template.
+- **DR704_API_Screenshots** – Test execution results and screenshots.
 
 ## 9. Environment Variables
 
