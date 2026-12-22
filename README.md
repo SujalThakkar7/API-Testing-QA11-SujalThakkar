@@ -8,7 +8,7 @@ Testing is performed using Postman and JavaScript.
 
 ## 2. Project Details
 
-- **Name:** [Your Name]
+- **Name:** Sujal Thakkar
 - **Course:** API Testing
 - **Batch:** QA 11.0 – Aug26 DR704
 - **Project:** DummyJSON API Testing
