@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/products/1
+method: PATCH
+body:
+  type: json
+  content: '{"title":"QA Patched Product"}'
+order: 13716

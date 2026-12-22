@@ -1,0 +1,4 @@
+$kind: http-request
+url: https://dummyjson.com/products/2
+method: GET
+order: 6000

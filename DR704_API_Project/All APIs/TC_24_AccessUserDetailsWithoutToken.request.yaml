@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://dummyjson.com/auth/me
+method: GET
+auth:
+  type: noauth
+order: 20000

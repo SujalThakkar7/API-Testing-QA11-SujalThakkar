@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://dummyjson.com/products?limit=abc
+method: GET
+queryParams:
+  limit: abc
+order: 3000

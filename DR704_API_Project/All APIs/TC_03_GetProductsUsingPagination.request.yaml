@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/products?limit=10&skip=5
+method: GET
+queryParams:
+  limit: "10"
+  skip: "5"
+order: 2019

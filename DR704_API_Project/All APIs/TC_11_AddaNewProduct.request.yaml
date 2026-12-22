@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/products/add
+method: POST
+body:
+  type: json
+  content: '{"title":"QA Practice Product","price":99}'
+order: 10000

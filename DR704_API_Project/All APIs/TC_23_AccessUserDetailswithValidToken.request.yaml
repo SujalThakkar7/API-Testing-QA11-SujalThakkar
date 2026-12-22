@@ -1,0 +1,8 @@
+$kind: http-request
+url: https://dummyjson.com/auth/me
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: ""
+order: 19000

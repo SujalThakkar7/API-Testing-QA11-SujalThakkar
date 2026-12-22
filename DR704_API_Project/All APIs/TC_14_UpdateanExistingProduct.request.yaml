@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/products/1
+method: PUT
+body:
+  type: json
+  content: '{"title":"QA Updated Product","price":149}'
+order: 12000

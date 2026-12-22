@@ -1,0 +1,4 @@
+$kind: http-request
+url: https://dummyjson.com/products/1000
+method: DELETE
+order: 15491
