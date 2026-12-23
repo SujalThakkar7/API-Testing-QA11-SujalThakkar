@@ -22,7 +22,7 @@ Testing is performed using Postman and JavaScript.
 ## 4. Tools Used
 
 - **Postman:** To send API requests and verify responses.
-- **JavaScript:** To write API test scripts (include this only if you have written scripts).
+- **JavaScript:** To write API test scripts
 - **GitHub:** To store and manage project files.
 
 ## 5. HTTP Methods Tested
